@@ -1,6 +1,6 @@
 # Django BSV Integration
 
-A Django package for Bitcoin SV (BSV) blockchain integration using the py-bsv SDK.
+A Django package for Bitcoin SV (BSV) blockchain integration using the [py-bsv SDK](https://test.pypi.org/project/django-bsv-integration/).
 
 ## Features
 
