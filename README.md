@@ -11,6 +11,20 @@ A [Django package](https://test.pypi.org/project/django-bsv-integration/) for Bi
 - UTXO management
 - Integration with WhatsOnChain and GorillaPool APIs
 
+## Your Virtual environment 
+
+```
+python3 -m venv .venv
+```
+
+### Get in 
+
+```
+source .venv/bin/activate
+```
+
+
+
 ## Installation
 
 ```bash
