@@ -31,6 +31,11 @@ source .venv/bin/activate
 pip install django-bsv-integration
 ```
 
+### Example after install
+
+![browser](docs/images/pip_install_django_bsv_integration.png)
+
+
 ## Quick Start
 
 1. Add "bsv_integration" to your INSTALLED_APPS:
